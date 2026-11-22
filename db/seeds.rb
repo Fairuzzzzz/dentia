@@ -7,6 +7,8 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+#
+return if Rails.env.production?
 
 user = User.find_or_create_by!(email: "dokter@klinikgigi.com") do |u|
   u.password = "password123"
