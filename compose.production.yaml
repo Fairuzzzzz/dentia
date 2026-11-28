@@ -7,7 +7,6 @@ services:
       SECRET_KEY_BASE: ${SECRET_KEY_BASE}
       DENTIA_DATABASE_PASSWORD: ${DENTIA_DATABASE_PASSWORD}
       PGHOST: db
-      SOLID_QUEUE_IN_PUMA: "false"
     expose:
       - "80"
     depends_on:
