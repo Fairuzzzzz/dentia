@@ -1,8 +1,8 @@
 services:
   web:
     build: 
-        image: ghcr.io/fairuzzzzz/dentia:latest
-        pull_policy: always
+      image: ghcr.io/fairuzzzzz/dentia:latest
+      pull_policy: always
     restart: unless-stopped
     environment:
       RAILS_ENV: production
