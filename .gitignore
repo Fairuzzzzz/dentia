@@ -36,5 +36,6 @@
 
 /vendor/bundle
 
-# Tailwind build output
-/app/assets/builds
+# Tailwind build output (keep the directory itself so Propshaft picks it up at boot)
+/app/assets/builds/*
+!/app/assets/builds/.keep
