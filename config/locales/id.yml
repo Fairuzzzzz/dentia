@@ -6,6 +6,9 @@ id:
       treatment_catalog: Katalog Tindakan
       appointment: Janji Temu
       billing: Pembiayaan
+      user: Akun
+      icd_code: Kode ICD-10
+      medical_record: Rekam Medis
     attributes:
       patient:
         name: Nama
@@ -43,6 +46,12 @@ id:
         clinic_name: Nama Klinik
         clinic_address: Alamat Klinik
         clinic_phone: Telepon Klinik
+    errors:
+      messages:
+        record_invalid: "Validasi gagal: %{errors}"
+        restrict_dependent_destroy:
+          has_one: "Tidak dapat dihapus karena masih terhubung dengan %{record}"
+          has_many: "Tidak dapat dihapus karena masih memiliki %{record}"
 
   sidebar:
     dashboard: Dashboard
@@ -278,3 +287,42 @@ id:
     abbr_day_names: [Min, Sen, Sel, Rab, Kam, Jum, Sab]
     month_names: [~, Januari, Februari, Maret, April, Mei, Juni, Juli, Agustus, September, Oktober, November, Desember]
     abbr_month_names: [~, Jan, Feb, Mar, Apr, Mei, Jun, Jul, Agt, Sep, Okt, Nov, Des]
+
+  errors:
+    format: "%{attribute} %{message}"
+    messages:
+      accepted: "harus disetujui"
+      blank: "tidak boleh kosong"
+      confirmation: "tidak cocok dengan %{attribute}"
+      empty: "tidak boleh kosong"
+      equal_to: "harus sama dengan %{count}"
+      even: "harus bilangan genap"
+      exclusion: "tidak tersedia"
+      greater_than: "harus lebih besar dari %{count}"
+      greater_than_or_equal_to: "harus lebih besar dari atau sama dengan %{count}"
+      in: "harus berada di dalam %{count}"
+      inclusion: "tidak termasuk dalam pilihan yang tersedia"
+      invalid: "tidak valid"
+      less_than: "harus lebih kecil dari %{count}"
+      less_than_or_equal_to: "harus lebih kecil dari atau sama dengan %{count}"
+      model_invalid: "Validasi gagal: %{errors}"
+      not_a_number: "bukan angka"
+      not_an_integer: "harus berupa bilangan bulat"
+      odd: "harus bilangan ganjil"
+      other_than: "harus selain %{count}"
+      present: "harus kosong"
+      required: "harus diisi"
+      taken: "sudah digunakan"
+      too_long:
+        one: "terlalu panjang (maksimal 1 karakter)"
+        other: "terlalu panjang (maksimal %{count} karakter)"
+      too_short:
+        one: "terlalu pendek (minimal 1 karakter)"
+        other: "terlalu pendek (minimal %{count} karakter)"
+      wrong_length:
+        one: "panjangnya harus 1 karakter"
+        other: "panjangnya harus %{count} karakter"
+      not_saved:
+        one: "1 kesalahan menghalangi %{resource} untuk disimpan:"
+        other: "%{count} kesalahan menghalangi %{resource} untuk disimpan:"
+

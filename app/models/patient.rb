@@ -4,6 +4,8 @@ class Patient < ApplicationRecord
 
   belongs_to :user
 
+  normalizes :nik, with: ->(nik) { nik.to_s.strip.presence }
+
   has_many :visits, dependent: :destroy
   has_many :medical_records, through: :visits
   has_many :appointments, dependent: :destroy

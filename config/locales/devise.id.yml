@@ -1,0 +1,63 @@
+id:
+  devise:
+    confirmations:
+      confirmed: "Alamat email Anda berhasil dikonfirmasi."
+      send_instructions: "Kami akan mengirim email berisi petunjuk konfirmasi alamat email Anda dalam beberapa menit."
+      send_paranoid_instructions: "Jika alamat email Anda terdaftar, kami akan mengirim email berisi petunjuk konfirmasi dalam beberapa menit."
+    failure:
+      already_authenticated: "Anda sudah masuk."
+      inactive: "Akun Anda belum aktif."
+      invalid: "Email atau kata sandi salah. Silakan periksa kembali."
+      locked: "Akun Anda terkunci."
+      last_attempt: "Anda memiliki satu kesempatan lagi sebelum akun terkunci."
+      not_found_in_database: "Email atau kata sandi salah. Silakan periksa kembali."
+      timeout: "Sesi Anda telah berakhir. Silakan masuk kembali."
+      unauthenticated: "Silakan masuk terlebih dahulu untuk melanjutkan."
+      unconfirmed: "Konfirmasi alamat email Anda terlebih dahulu untuk melanjutkan."
+    mailer:
+      confirmation_instructions:
+        subject: "Petunjuk konfirmasi akun Dentia"
+      reset_password_instructions:
+        subject: "Petunjuk pengaturan ulang kata sandi Dentia"
+      unlock_instructions:
+        subject: "Petunjuk membuka akun Dentia"
+      email_changed:
+        subject: "Alamat email Dentia diubah"
+      password_change:
+        subject: "Kata sandi Dentia diubah"
+    omniauth_callbacks:
+      failure: "Tidak dapat memverifikasi akun %{kind} karena \"%{reason}\"."
+      success: "Berhasil masuk dari akun %{kind}."
+    passwords:
+      no_token: "Halaman ini hanya bisa dibuka melalui tautan dari email reset kata sandi. Pastikan Anda membuka tautan lengkap dari email tersebut."
+      send_instructions: "Jika email Anda terdaftar, kami sudah mengirim tautan untuk mengatur ulang kata sandi. Silakan periksa kotak masuk Anda."
+      send_paranoid_instructions: "Jika email Anda terdaftar, kami sudah mengirim tautan reset kata sandi ke email tersebut."
+      updated: "Kata sandi berhasil diubah. Anda sekarang sudah masuk."
+      updated_not_active: "Kata sandi berhasil diubah."
+    registrations:
+      destroyed: "Akun Anda berhasil dihapus. Sampai jumpa lagi."
+      signed_up: "Akun berhasil dibuat. Selamat datang di Dentia."
+      signed_up_but_inactive: "Akun berhasil dibuat, tetapi Anda belum bisa masuk karena akun belum aktif."
+      signed_up_but_locked: "Akun berhasil dibuat, tetapi Anda belum bisa masuk karena akun terkunci."
+      signed_up_but_unconfirmed: "Kami sudah mengirim email berisi tautan konfirmasi. Silakan buka tautan tersebut untuk mengaktifkan akun."
+      update_needs_confirmation: "Perubahan akun berhasil disimpan, tetapi alamat email baru perlu dikonfirmasi. Silakan buka tautan konfirmasi di email Anda."
+      updated: "Akun berhasil diperbarui."
+      updated_but_not_signed_in: "Akun berhasil diperbarui. Karena kata sandi berubah, silakan masuk kembali."
+    sessions:
+      signed_in: "Berhasil masuk. Selamat datang kembali."
+      signed_out: "Anda berhasil keluar."
+      already_signed_out: "Anda sudah keluar."
+    unlocks:
+      send_instructions: "Kami akan mengirim email berisi petunjuk membuka akun Anda dalam beberapa menit."
+      send_paranoid_instructions: "Jika akun Anda terdaftar, kami akan mengirim email berisi petunjuk membuka akun dalam beberapa menit."
+      unlocked: "Akun Anda berhasil dibuka. Silakan masuk untuk melanjutkan."
+  errors:
+    messages:
+      already_confirmed: "sudah dikonfirmasi, silakan coba masuk"
+      confirmation_period_expired: "harus dikonfirmasi dalam %{period}, silakan minta tautan baru"
+      expired: "sudah kedaluwarsa, silakan minta tautan baru"
+      not_found: "tidak ditemukan"
+      not_locked: "tidak terkunci"
+      not_saved:
+        one: "1 kesalahan menghalangi %{resource} untuk disimpan:"
+        other: "%{count} kesalahan menghalangi %{resource} untuk disimpan:"

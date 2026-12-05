@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_08_09_030131) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_05_000001) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
   enable_extension "pgcrypto"
@@ -95,6 +95,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_08_09_030131) do
     t.string "code", null: false
     t.datetime "created_at", null: false
     t.text "description"
+    t.text "description_en"
     t.datetime "updated_at", null: false
     t.index ["code"], name: "index_icd_codes_on_code", unique: true
   end
@@ -150,7 +151,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_08_09_030131) do
     t.datetime "updated_at", null: false
     t.uuid "user_id"
     t.index ["discarded_at"], name: "index_patients_on_discraded_at"
-    t.index ["nik"], name: "index_patients_on_nik", unique: true
+    t.index ["user_id", "nik"], name: "index_patients_on_user_id_and_nik", unique: true, where: "((nik IS NOT NULL) AND ((nik)::text <> ''::text))"
     t.index ["user_id", "patient_number"], name: "index_patients_on_user_id_and_patient_number", unique: true
     t.index ["user_id"], name: "index_patients_on_user_id"
   end
@@ -206,7 +207,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_08_09_030131) do
     t.string "name", null: false
     t.datetime "updated_at", null: false
     t.uuid "user_id"
-    t.index ["code"], name: "index_treatment_catalogs_on_code", unique: true
+    t.index ["user_id", "code"], name: "index_treatment_catalogs_on_user_id_and_code", unique: true, where: "((code IS NOT NULL) AND ((code)::text <> ''::text))"
     t.index ["user_id"], name: "index_treatment_catalogs_on_user_id"
   end
 
