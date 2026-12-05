@@ -1,0 +1,788 @@
+- code: K00.0
+  description: Anodonsia (termasuk hipodonsia, oligodonsia)
+  description_en: Anodontia
+  category: K00
+- code: K00.1
+  description: Gigi berlebih (supernumerary, mis. mesiodens)
+  description_en: Supernumerary teeth
+  category: K00
+- code: K00.2
+  description: Kelainan ukuran dan bentuk gigi (mikrodonsia, makrodonsia, fusi, geminasi, peg-shaped)
+  description_en: Abnormalities of size and form of teeth
+  category: K00
+- code: K00.3
+  description: Gigi berbintik (mottled teeth, mis. fluorosis)
+  description_en: Mottled teeth
+  category: K00
+- code: K00.4
+  description: Gangguan pembentukan gigi (mis. hipoplasia enamel)
+  description_en: Disturbances in tooth formation
+  category: K00
+- code: K00.5
+  description: Gangguan herediter struktur gigi (mis. amelogenesis/dentinogenesis imperfekta)
+  description_en: Hereditary disturbances in tooth structure, NEC
+  category: K00
+- code: K00.6
+  description: Gangguan erupsi gigi (mis. persistensi gigi sulung)
+  description_en: Disturbances in tooth eruption
+  category: K00
+- code: K00.7
+  description: Sindrom tumbuh gigi (teething)
+  description_en: Teething syndrome
+  category: K00
+- code: K00.8
+  description: Gangguan perkembangan gigi lainnya
+  description_en: Other disorders of tooth development
+  category: K00
+- code: K00.9
+  description: Gangguan perkembangan gigi, tidak spesifik
+  description_en: Disorder of tooth development, unspecified
+  category: K00
+- code: K01.0
+  description: Gigi tertanam (gagal erupsi tanpa terhalang gigi lain)
+  description_en: Embedded teeth
+  category: K01
+- code: K01.1
+  description: Gigi impaksi (gagal erupsi karena terhalang gigi lain)
+  description_en: Impacted teeth
+  category: K01
+- code: K02.0
+  description: Karies terbatas pada email (termasuk white spot lesion)
+  description_en: Caries limited to enamel
+  category: K02
+- code: K02.1
+  description: Karies dentin
+  description_en: Caries of dentine
+  category: K02
+- code: K02.2
+  description: Karies sementum
+  description_en: Caries of cementum
+  category: K02
+- code: K02.3
+  description: Karies terhenti (arrested)
+  description_en: Arrested dental caries
+  category: K02
+- code: K02.4
+  description: Odontoklasia
+  description_en: Odontoclasia
+  category: K02
+- code: K02.5
+  description: Karies dengan pulpa terbuka (versi 2019)
+  description_en: Caries with pulp exposure
+  category: K02
+- code: K02.6
+  description: Dental caries on smooth surface
+  description_en: Dental caries on smooth surface
+  category: K02
+- code: K02.7
+  description: Dental root caries
+  description_en: Dental root caries
+  category: K02
+- code: K02.8
+  description: Karies gigi lainnya
+  description_en: Other dental caries
+  category: K02
+- code: K02.9
+  description: Karies gigi, tidak spesifik
+  description_en: Dental caries, unspecified
+  category: K02
+- code: K02.51
+  description: Caries pit and fissure surface limited to enamel
+  description_en: Caries pit and fissure surface limited to enamel
+  category: K02
+- code: K02.52
+  description: Caries pit and fissure surface penetrating into dentin
+  description_en: Caries pit and fissure surface penetrating into dentin
+  category: K02
+- code: K02.53
+  description: Caries pit and fissure surface penetrating into pulp
+  description_en: Caries pit and fissure surface penetrating into pulp
+  category: K02
+- code: K02.61
+  description: Caries smooth surface limited to enamel
+  description_en: Caries smooth surface limited to enamel
+  category: K02
+- code: K02.62
+  description: Caries smooth surface penetrating into dentin
+  description_en: Caries smooth surface penetrating into dentin
+  category: K02
+- code: K02.63
+  description: Caries smooth surface penetrating into pulp
+  description_en: Caries smooth surface penetrating into pulp
+  category: K02
+- code: K03.0
+  description: Atrisi gigi berlebihan
+  description_en: Excessive attrition of teeth
+  category: K03
+- code: K03.1
+  description: Abrasi gigi
+  description_en: Abrasion of teeth
+  category: K03
+- code: K03.2
+  description: Erosi gigi
+  description_en: Erosion of teeth
+  category: K03
+- code: K03.3
+  description: Resorpsi gigi patologis
+  description_en: Pathological resorption of teeth
+  category: K03
+- code: K03.4
+  description: Hipersementosis
+  description_en: Hypercementosis
+  category: K03
+- code: K03.5
+  description: Ankilosis gigi
+  description_en: Ankylosis of teeth
+  category: K03
+- code: K03.6
+  description: Deposit pada gigi (karang gigi/kalkulus, stain ekstrinsik)
+  description_en: Deposits [accretions] on teeth
+  category: K03
+- code: K03.7
+  description: Perubahan warna jaringan keras gigi pasca-erupsi
+  description_en: Posteruptive colour changes of dental hard tissues
+  category: K03
+- code: K03.8
+  description: Penyakit jaringan keras gigi lain yang spesifik
+  description_en: Other specified diseases of hard tissues of teeth
+  category: K03
+- code: K03.9
+  description: Penyakit jaringan keras gigi, tidak spesifik
+  description_en: Disease of hard tissues of teeth, unspecified
+  category: K03
+- code: K03.81
+  description: Cracked tooth
+  description_en: Cracked tooth
+  category: K03
+- code: K03.89
+  description: Other specified diseases of hard tissues of teeth
+  description_en: Other specified diseases of hard tissues of teeth
+  category: K03
+- code: K04.0
+  description: Pulpitis (akut, kronis, reversibel, ireversibel)
+  description_en: Pulpitis
+  category: K04
+- code: K04.01
+  description: Reversible pulpitis
+  description_en: Reversible pulpitis
+  category: K04
+- code: K04.1
+  description: Nekrosis pulpa (gangren pulpa)
+  description_en: Necrosis of pulp
+  category: K04
+- code: K04.02
+  description: Irreversible pulpitis
+  description_en: Irreversible pulpitis
+  category: K04
+- code: K04.2
+  description: Degenerasi pulpa (dentikel, kalsifikasi pulpa)
+  description_en: Pulp degeneration
+  category: K04
+- code: K04.3
+  description: Pembentukan jaringan keras abnormal di pulpa
+  description_en: Abnormal hard tissue formation in pulp
+  category: K04
+- code: K04.4
+  description: Periodontitis apikalis akut asal pulpa
+  description_en: Acute apical periodontitis of pulpal origin
+  category: K04
+- code: K04.5
+  description: Periodontitis apikalis kronis (granuloma periapikal)
+  description_en: Chronic apical periodontitis
+  category: K04
+- code: K04.6
+  description: Abses periapikal dengan sinus/fistula
+  description_en: Periapical abscess with sinus
+  category: K04
+- code: K04.7
+  description: Abses periapikal tanpa sinus
+  description_en: Periapical abscess without sinus
+  category: K04
+- code: K04.8
+  description: Kista radikular (kista periapikal/residual)
+  description_en: Radicular cyst
+  category: K04
+- code: K04.9
+  description: Penyakit pulpa dan periapikal lain/tidak spesifik
+  description_en: Other and unspecified diseases of pulp and periapical tissues
+  category: K04
+- code: K04.90
+  description: Unspecified diseases of pulp and periapical tissues
+  description_en: Unspecified diseases of pulp and periapical tissues
+  category: K04
+- code: K04.99
+  description: Other diseases of pulp and periapical tissues
+  description_en: Other diseases of pulp and periapical tissues
+  category: K04
+- code: K05.0
+  description: Gingivitis akut
+  description_en: Acute gingivitis
+  category: K05
+- code: K05.00
+  description: Acute gingivitis, plaque induced
+  description_en: Acute gingivitis, plaque induced
+  category: K05
+- code: K05.01
+  description: Acute gingivitis, non-plaque induced
+  description_en: Acute gingivitis, non-plaque induced
+  category: K05
+- code: K05.1
+  description: Gingivitis kronis
+  description_en: Chronic gingivitis
+  category: K05
+- code: K05.2
+  description: Periodontitis akut (termasuk abses periodontal, perikoronitis akut)
+  description_en: Acute periodontitis
+  category: K05
+- code: K05.3
+  description: Periodontitis kronis (termasuk perikoronitis kronis)
+  description_en: Chronic periodontitis
+  category: K05
+- code: K05.4
+  description: Periodontosis
+  description_en: Periodontosis
+  category: K05
+- code: K05.5
+  description: Penyakit periodontal lainnya
+  description_en: Other periodontal diseases
+  category: K05
+- code: K05.6
+  description: Penyakit periodontal, tidak spesifik
+  description_en: Periodontal disease, unspecified
+  category: K05
+- code: K05.10
+  description: Chronic gingivitis, plaque induced
+  description_en: Chronic gingivitis, plaque induced
+  category: K05
+- code: K05.11
+  description: Chronic gingivitis, non-plaque induced
+  description_en: Chronic gingivitis, non-plaque induced
+  category: K05
+- code: K05.20
+  description: Aggressive periodontitis, unspecified
+  description_en: Aggressive periodontitis, unspecified
+  category: K05
+- code: K05.30
+  description: Chronic periodontitis, unspecified
+  description_en: Chronic periodontitis, unspecified
+  category: K05
+- code: K05.211
+  description: Aggressive periodontitis, localized, slight
+  description_en: Aggressive periodontitis, localized, slight
+  category: K05
+- code: K05.212
+  description: Aggressive periodontitis, localized, moderate
+  description_en: Aggressive periodontitis, localized, moderate
+  category: K05
+- code: K05.213
+  description: Aggressive periodontitis, localized, severe
+  description_en: Aggressive periodontitis, localized, severe
+  category: K05
+- code: K05.219
+  description: Aggressive periodontitis, localized, unspecified
+  description_en: Aggressive periodontitis, localized, unspecified
+  category: K05
+- code: K05.221
+  description: Aggressive periodontitis, generalized, slight
+  description_en: Aggressive periodontitis, generalized, slight
+  category: K05
+- code: K05.222
+  description: Aggressive periodontitis, generalized, moderate
+  description_en: Aggressive periodontitis, generalized, moderate
+  category: K05
+- code: K05.223
+  description: Aggressive periodontitis, generalized, severe
+  description_en: Aggressive periodontitis, generalized, severe
+  category: K05
+- code: K05.229
+  description: Aggressive periodontitis, generalized, unspecified
+  description_en: Aggressive periodontitis, generalized, unspecified
+  category: K05
+- code: K05.311
+  description: Chronic periodontitis, localized, slight
+  description_en: Chronic periodontitis, localized, slight
+  category: K05
+- code: K05.312
+  description: Chronic periodontitis, localized, moderate
+  description_en: Chronic periodontitis, localized, moderate
+  category: K05
+- code: K05.313
+  description: Chronic periodontitis, localized, severe
+  description_en: Chronic periodontitis, localized, severe
+  category: K05
+- code: K05.319
+  description: Chronic periodontitis, localized, unspecified
+  description_en: Chronic periodontitis, localized, unspecified
+  category: K05
+- code: K05.321
+  description: Chronic periodontitis, generalized, slight
+  description_en: Chronic periodontitis, generalized, slight
+  category: K05
+- code: K05.322
+  description: Chronic periodontitis, generalized, moderate
+  description_en: Chronic periodontitis, generalized, moderate
+  category: K05
+- code: K05.323
+  description: Chronic periodontitis, generalized, severe
+  description_en: Chronic periodontitis, generalized, severe
+  category: K05
+- code: K05.329
+  description: Chronic periodontitis, generalized, unspecified
+  description_en: Chronic periodontitis, generalized, unspecified
+  category: K05
+- code: K06.0
+  description: Resesi gingiva
+  description_en: Gingival recession
+  category: K06
+- code: K06.1
+  description: Pembesaran gingiva
+  description_en: Gingival enlargement
+  category: K06
+- code: K06.2
+  description: Lesi gingiva dan linggir alveolar akibat trauma
+  description_en: Gingival and edentulous alveolar ridge lesions associated with trauma
+  category: K06
+- code: K06.3
+  description: Horizontal alveolar bone loss
+  description_en: Horizontal alveolar bone loss
+  category: K06
+- code: K06.8
+  description: Gangguan gingiva dan linggir alveolar lain yang spesifik
+  description_en: Other specified disorders of gingiva and edentulous alveolar ridge
+  category: K06
+- code: K06.9
+  description: Gangguan gingiva dan linggir alveolar, tidak spesifik
+  description_en: Disorder of gingiva and edentulous alveolar ridge, unspecified
+  category: K06
+- code: K06.010
+  description: Localized gingival recession, unspecified
+  description_en: Localized gingival recession, unspecified
+  category: K06
+- code: K06.011
+  description: Localized gingival recession, minimal
+  description_en: Localized gingival recession, minimal
+  category: K06
+- code: K06.012
+  description: Localized gingival recession, moderate
+  description_en: Localized gingival recession, moderate
+  category: K06
+- code: K06.013
+  description: Localized gingival recession, severe
+  description_en: Localized gingival recession, severe
+  category: K06
+- code: K06.020
+  description: Generalized gingival recession, unspecified
+  description_en: Generalized gingival recession, unspecified
+  category: K06
+- code: K06.021
+  description: Generalized gingival recession, minimal
+  description_en: Generalized gingival recession, minimal
+  category: K06
+- code: K06.022
+  description: Generalized gingival recession, moderate
+  description_en: Generalized gingival recession, moderate
+  category: K06
+- code: K06.023
+  description: Generalized gingival recession, severe
+  description_en: Generalized gingival recession, severe
+  category: K06
+- code: K07.0
+  description: Anomali mayor ukuran rahang
+  description_en: Major anomalies of jaw size
+  category: K07
+- code: K07.1
+  description: Anomali hubungan rahang dengan basis kranium
+  description_en: Anomalies of jaw-cranial base relationship
+  category: K07
+- code: K07.2
+  description: Anomali hubungan lengkung gigi
+  description_en: Anomalies of dental arch relationship
+  category: K07
+- code: K07.3
+  description: Anomali posisi gigi (crowding, diastema, rotasi, transposisi)
+  description_en: Anomalies of tooth position
+  category: K07
+- code: K07.4
+  description: Maloklusi, tidak spesifik
+  description_en: Malocclusion, unspecified
+  category: K07
+- code: K07.5
+  description: Kelainan fungsional dentofasial
+  description_en: Dentofacial functional abnormalities
+  category: K07
+- code: K07.6
+  description: Gangguan sendi temporomandibular (TMD)
+  description_en: Temporomandibular joint disorders
+  category: K07
+- code: K07.8
+  description: Anomali dentofasial lainnya
+  description_en: Other dentofacial anomalies
+  category: K07
+- code: K07.9
+  description: Anomali dentofasial, tidak spesifik
+  description_en: Dentofacial anomaly, unspecified
+  category: K07
+- code: K08.0
+  description: Tanggalnya gigi akibat penyebab sistemik
+  description_en: Exfoliation of teeth due to systemic causes
+  category: K08
+- code: K08.1
+  description: Kehilangan gigi akibat kecelakaan, pencabutan, atau penyakit periodontal lokal
+  description_en: Loss of teeth due to accident, extraction or local periodontal disease
+  category: K08
+- code: K08.2
+  description: Atrofi linggir alveolar tak bergigi
+  description_en: Atrophy of edentulous alveolar ridge
+  category: K08
+- code: K08.3
+  description: Sisa akar gigi
+  description_en: Retained dental root
+  category: K08
+- code: K08.8
+  description: Gangguan gigi dan jaringan pendukung lain yang spesifik (termasuk sakit gigi/toothache NOS)
+  description_en: Other specified disorders of teeth and supporting structures
+  category: K08
+- code: K08.9
+  description: Gangguan gigi dan jaringan pendukung, tidak spesifik
+  description_en: Disorder of teeth and supporting structures, unspecified
+  category: K08
+- code: K08.50
+  description: Unsatisfactory restoration of tooth, unspecified
+  description_en: Unsatisfactory restoration of tooth, unspecified
+  category: K08
+- code: K08.51
+  description: Open restoration margins of tooth
+  description_en: Open restoration margins of tooth
+  category: K08
+- code: K08.52
+  description: Unrepairable overhanging of dental restorative materials
+  description_en: Unrepairable overhanging of dental restorative materials
+  category: K08
+- code: K08.54
+  description: Contour of existing restoration of tooth biologically incompatible
+  description_en: Contour of existing restoration of tooth biologically incompatible
+  category: K08
+- code: K08.55
+  description: Allergy to existing dental restorative material
+  description_en: Allergy to existing dental restorative material
+  category: K08
+- code: K08.56
+  description: Poor aesthetic of existing restoration of tooth
+  description_en: Poor aesthetic of existing restoration of tooth
+  category: K08
+- code: K08.59
+  description: Other unsatisfactory restoration of tooth
+  description_en: Other unsatisfactory restoration of tooth
+  category: K08
+- code: K08.81
+  description: Primary occlusal trauma
+  description_en: Primary occlusal trauma
+  category: K08
+- code: K08.82
+  description: Secondary occlusal trauma
+  description_en: Secondary occlusal trauma
+  category: K08
+- code: K08.89
+  description: Other specified disorders of teeth and supporting structures
+  description_en: Other specified disorders of teeth and supporting structures
+  category: K08
+- code: K08.101
+  description: Complete loss of teeth, unspecified cause, class I
+  description_en: Complete loss of teeth, unspecified cause, class I
+  category: K08
+- code: K08.102
+  description: Complete loss of teeth, unspecified cause, class II
+  description_en: Complete loss of teeth, unspecified cause, class II
+  category: K08
+- code: K08.103
+  description: Complete loss of teeth, unspecified cause, class III
+  description_en: Complete loss of teeth, unspecified cause, class III
+  category: K08
+- code: K08.104
+  description: Complete loss of teeth, unspecified cause, class IV
+  description_en: Complete loss of teeth, unspecified cause, class IV
+  category: K08
+- code: K08.109
+  description: Complete loss of teeth, unspecified cause, unspecified class
+  description_en: Complete loss of teeth, unspecified cause, unspecified class
+  category: K08
+- code: K08.530
+  description: Fractured dental restorative material without loss of material
+  description_en: Fractured dental restorative material without loss of material
+  category: K08
+- code: K08.531
+  description: Fractured dental restorative material with loss of material
+  description_en: Fractured dental restorative material with loss of material
+  category: K08
+- code: K08.539
+  description: Fractured dental restorative material, unspecified
+  description_en: Fractured dental restorative material, unspecified
+  category: K08
+- code: K09.0
+  description: Kista odontogenik perkembangan (mis. kista dentigerous)
+  description_en: Developmental odontogenic cysts
+  category: K09
+- code: K09.1
+  description: Kista perkembangan non-odontogenik regio mulut
+  description_en: Developmental (nonodontogenic) cysts of oral region
+  category: K09
+- code: K09.2
+  description: Kista rahang lainnya
+  description_en: Other cysts of jaw
+  category: K09
+- code: K09.8
+  description: Kista regio mulut lainnya
+  description_en: Other cysts of oral region, NEC
+  category: K09
+- code: K09.9
+  description: Kista regio mulut, tidak spesifik
+  description_en: Cyst of oral region, unspecified
+  category: K09
+- code: K10.0
+  description: Gangguan perkembangan rahang
+  description_en: Developmental disorders of jaws
+  category: K10
+- code: K10.1
+  description: Granuloma sel raksasa sentral
+  description_en: Giant cell granuloma, central
+  category: K10
+- code: K10.2
+  description: Kondisi inflamasi rahang (mis. osteomielitis rahang)
+  description_en: Inflammatory conditions of jaws
+  category: K10
+- code: K10.3
+  description: Alveolitis rahang (dry socket)
+  description_en: Alveolitis of jaws
+  category: K10
+- code: K10.8
+  description: Penyakit rahang lain yang spesifik
+  description_en: Other specified diseases of jaws
+  category: K10
+- code: K10.9
+  description: Penyakit rahang, tidak spesifik
+  description_en: Disease of jaws, unspecified
+  category: K10
+- code: K11.0
+  description: Atrofi kelenjar ludah
+  description_en: Atrophy of salivary gland
+  category: K11
+- code: K11.1
+  description: Hipertrofi kelenjar ludah
+  description_en: Hypertrophy of salivary gland
+  category: K11
+- code: K11.2
+  description: Sialadenitis
+  description_en: Sialoadenitis
+  category: K11
+- code: K11.3
+  description: Abses kelenjar ludah
+  description_en: Abscess of salivary gland
+  category: K11
+- code: K11.4
+  description: Fistula kelenjar ludah
+  description_en: Fistula of salivary gland
+  category: K11
+- code: K11.5
+  description: Sialolitiasis (batu kelenjar ludah)
+  description_en: Sialolithiasis
+  category: K11
+- code: K11.6
+  description: Mukokel kelenjar ludah
+  description_en: Mucocele of salivary gland
+  category: K11
+- code: K11.7
+  description: Gangguan sekresi saliva (mis. xerostomia, hipersalivasi)
+  description_en: Disturbances of salivary secretion
+  category: K11
+- code: K11.8
+  description: Penyakit kelenjar ludah lainnya
+  description_en: Other diseases of salivary glands
+  category: K11
+- code: K11.9
+  description: Penyakit kelenjar ludah, tidak spesifik
+  description_en: Disease of salivary gland, unspecified
+  category: K11
+- code: K11.20
+  description: Sialoadenitis, unspecified
+  description_en: Sialoadenitis, unspecified
+  category: K11
+- code: K11.21
+  description: Acute sialoadenitis
+  description_en: Acute sialoadenitis
+  category: K11
+- code: K11.22
+  description: Acute recurrent sialoadenitis
+  description_en: Acute recurrent sialoadenitis
+  category: K11
+- code: K11.23
+  description: Chronic sialoadenitis
+  description_en: Chronic sialoadenitis
+  category: K11
+- code: K12.0
+  description: Stomatitis aftosa rekuren (sariawan/RAS)
+  description_en: Recurrent oral aphthae
+  category: K12
+- code: K12.1
+  description: Stomatitis bentuk lain (termasuk denture stomatitis)
+  description_en: Other forms of stomatitis
+  category: K12
+- code: K12.2
+  description: Selulitis dan abses mulut (termasuk abses submandibula)
+  description_en: Cellulitis and abscess of mouth
+  category: K12
+- code: K12.3
+  description: Mukositis oral (ulseratif)
+  description_en: Oral mucositis (ulcerative)
+  category: K12
+- code: K12.30
+  description: Oral mucositis (ulcerative), unspecified
+  description_en: Oral mucositis (ulcerative), unspecified
+  category: K12
+- code: K12.31
+  description: Oral mucositis (ulcerative) due to antineoplastic therapy
+  description_en: Oral mucositis (ulcerative) due to antineoplastic therapy
+  category: K12
+- code: K12.32
+  description: Oral mucositis (ulcerative) due to other drugs
+  description_en: Oral mucositis (ulcerative) due to other drugs
+  category: K12
+- code: K12.33
+  description: Oral mucositis (ulcerative) due to radiation
+  description_en: Oral mucositis (ulcerative) due to radiation
+  category: K12
+- code: K12.39
+  description: Other oral mucositis (ulcerative)
+  description_en: Other oral mucositis (ulcerative)
+  category: K12
+- code: K13.0
+  description: Penyakit bibir (mis. keilitis angularis)
+  description_en: Diseases of lips
+  category: K13
+- code: K13.1
+  description: Kebiasaan menggigit pipi dan bibir
+  description_en: Cheek and lip biting
+  category: K13
+- code: K13.2
+  description: Leukoplakia dan gangguan epitel mulut lain, termasuk lidah
+  description_en: Leukoplakia and other disturbances of oral epithelium, including tongue
+  category: K13
+- code: K13.3
+  description: Hairy leukoplakia
+  description_en: Hairy leukoplakia
+  category: K13
+- code: K13.4
+  description: Granuloma dan lesi mirip granuloma mukosa mulut
+  description_en: Granuloma and granuloma-like lesions of oral mucosa
+  category: K13
+- code: K13.5
+  description: Fibrosis submukosa oral
+  description_en: Oral submucous fibrosis
+  category: K13
+- code: K13.6
+  description: Hiperplasia iritatif mukosa mulut
+  description_en: Irritative hyperplasia of oral mucosa
+  category: K13
+- code: K13.7
+  description: Lesi mukosa mulut lain dan tidak spesifik
+  description_en: Other and unspecified lesions of oral mucosa
+  category: K13
+- code: K13.21
+  description: Leukoplakia of oral mucosa, including tongue
+  description_en: Leukoplakia of oral mucosa, including tongue
+  category: K13
+- code: K13.22
+  description: Minimal keratinized residual ridge mucosa
+  description_en: Minimal keratinized residual ridge mucosa
+  category: K13
+- code: K13.23
+  description: Excessive keratinized residual ridge mucosa
+  description_en: Excessive keratinized residual ridge mucosa
+  category: K13
+- code: K13.24
+  description: Leukokeratosis nicotina palati
+  description_en: Leukokeratosis nicotina palati
+  category: K13
+- code: K13.29
+  description: Other disturbances of oral epithelium, including tongue
+  description_en: Other disturbances of oral epithelium, including tongue
+  category: K13
+- code: K13.70
+  description: Unspecified lesions of oral mucosa
+  description_en: Unspecified lesions of oral mucosa
+  category: K13
+- code: K13.79
+  description: Other lesions of oral mucosa
+  description_en: Other lesions of oral mucosa
+  category: K13
+- code: K14.0
+  description: Glositis
+  description_en: Glossitis
+  category: K14
+- code: K14.1
+  description: Lidah geografik
+  description_en: Geographic tongue
+  category: K14
+- code: K14.2
+  description: Glositis rhomboid median
+  description_en: Median rhomboid glossitis
+  category: K14
+- code: K14.3
+  description: Hipertrofi papila lidah
+  description_en: Hypertrophy of tongue papillae
+  category: K14
+- code: K14.4
+  description: Atrofi papila lidah
+  description_en: Atrophy of tongue papillae
+  category: K14
+- code: K14.5
+  description: Lidah beralur (fissured/plicated tongue)
+  description_en: Plicated tongue
+  category: K14
+- code: K14.6
+  description: Glosodinia (lidah terasa terbakar/nyeri)
+  description_en: Glossodynia
+  category: K14
+- code: K14.8
+  description: Penyakit lidah lainnya
+  description_en: Other diseases of tongue
+  category: K14
+- code: K14.9
+  description: Penyakit lidah, tidak spesifik
+  description_en: Disease of tongue, unspecified
+  category: K14
+- code: S02.5
+  description: Fraktur gigi (gigi patah)
+  description_en: Fracture of tooth
+  category: S02
+- code: S02.6
+  description: Fraktur mandibula
+  description_en: Fracture of mandible
+  category: S02
+- code: S03.0
+  description: Dislokasi rahang (TMJ)
+  description_en: Dislocation of jaw
+  category: S03
+- code: S03.2
+  description: Dislokasi gigi (luksasi/avulsi)
+  description_en: Dislocation of tooth
+  category: S03
+- code: Z01.2
+  description: Pemeriksaan gigi (kontrol/check-up rutin)
+  description_en: Dental examination
+  category: Z01
+- code: Z46.3
+  description: Pemasangan dan penyesuaian protesa gigi
+  description_en: Fitting and adjustment of dental prosthetic device
+  category: Z46
+- code: Z46.4
+  description: Pemasangan dan penyesuaian alat ortodonti
+  description_en: Fitting and adjustment of orthodontic device
+  category: Z46
+- code: Z96.5
+  description: Adanya implan akar gigi dan mandibula
+  description_en: Presence of tooth-root and mandibular implants
+  category: Z96
+- code: Z97.2
+  description: Adanya protesa gigi (lengkap/sebagian)
+  description_en: Presence of dental prosthetic device (complete)(partial)
+  category: Z97

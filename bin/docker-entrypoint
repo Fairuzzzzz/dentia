@@ -3,6 +3,9 @@
 # If running the rails server then create or migrate existing database
 if [ "${@: -2:1}" == "./bin/rails" ] && [ "${@: -1:1}" == "server" ]; then
   ./bin/rails db:prepare
+  # db:prepare only seeds a freshly created database, so keep reference data
+  # (ICD-10 codes) up to date on existing databases too. Seeds are idempotent.
+  ./bin/rails db:seed
 fi
 
 exec "${@}"
